@@ -1,2 +1,2 @@
-![](https://drive.google.com/file/d/1jHDxmE4f0AYSMNL5ih8ewwal_mbZjb0U/view?usp=sharing)
+![](https://github.com/rmedinahu/babyset/blob/master/sample-class-diagram-grocgetter.png)
 Welcome to the babyset wiki!
